@@ -1,7 +1,16 @@
 
+def find_all_names_a1(sheet):
+    all_names_loc =sheet.sheet1.findall('Name')
+    a1_notations = [cell.address for cell in all_names_loc]
+    print(a1_notations)
+    return a1_notations
+
+def get_move_block_start_cell(sheet,start_cell):
+    start_cell = sheet.sheet1.acell(start_cell)
+    return start_cell
 
 def get_move_block_vals(sheet):
-    start_cell = sheet.sheet1.acell('a1')
+    start_cell = 0
     start_row = start_cell.row
     start_col = start_cell.col
     cell_value = start_cell.value
@@ -11,7 +20,6 @@ def get_move_block_vals(sheet):
     move_class = sheet.sheet1.cell(start_row +1, start_col +3).value
     move_effect = sheet.sheet1.cell(start_row +3, start_col).value
     
-    #
     return move_name, move_type, move_tier, move_class, move_effect
 
 
