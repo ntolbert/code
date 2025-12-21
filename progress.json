@@ -1,0 +1,3617 @@
+{
+  "last_index": 824,
+  "moves": [
+    [
+      "Twineedle",
+      "Bug",
+      "1",
+      "Physical",
+      "Roll this attack 2 times. Target is poisoned on critical."
+    ],
+    [
+      "U-Turn",
+      "Bug",
+      "1",
+      "Physical",
+      "On a successful hit, user is switched out for a different Pokemon. This move ignores entry hazards."
+    ],
+    [
+      "Steamroller",
+      "Bug",
+      "1",
+      "Physical",
+      "If 3 or more damage is inflicted the target flinches"
+    ],
+    [
+      "Skitter Smack",
+      "Bug",
+      "2",
+      "Physical",
+      "On a successful hit, remove 1 die from target's Special Attack dice pool."
+    ],
+    [
+      "Bite",
+      "Dark",
+      "1",
+      "Physical",
+      "If 3 or more damage is inflicted, target flinches."
+    ],
+    [
+      "Knock Off",
+      "Dark",
+      "1",
+      "Physical",
+      "Targets held item is discarded."
+    ],
+    [
+      "Dragon Tail",
+      "Dragon",
+      "2",
+      "Physical",
+      "Target switches out with the next Pokemon in the opposing Trainers lineup."
+    ],
+    [
+      "Clanging Scales",
+      "Dragon",
+      "2",
+      "Special",
+      "On a successful attack, target removes 1 from their Defense dice pool."
+    ],
+    [
+      "Thunder Punch",
+      "Electric",
+      "2",
+      "Physical",
+      "Target is paralyzed on critical."
+    ],
+    [
+      "Magnet Rise",
+      "Electric",
+      "1",
+      "Status",
+      "User becomes immune to Ground-Type moves for 5 rounds."
+    ],
+    [
+      "Ion Deluge",
+      "Electric",
+      "1",
+      "Status",
+      "Normal-Type moves targeting or coming from the user become Electric-Type moves."
+    ],
+    [
+      "Pika Papow",
+      "Electric",
+      "1",
+      "Special",
+      "This move always hits."
+    ],
+    [
+      "Sweet Kiss",
+      "Fairy",
+      "1",
+      "Status",
+      "Target becomes confused."
+    ],
+    [
+      "Moonblast",
+      "Fairy",
+      "2",
+      "Special",
+      "Target removes 1 die from its Special Attack dice pool."
+    ],
+    [
+      "Sparkly Swirl",
+      "Fairy",
+      "2",
+      "Special",
+      "User heals all status effects."
+    ],
+    [
+      "Karate Chop",
+      "Fighting",
+      "1",
+      "Physical",
+      "1 less 6 needed for a critical hit."
+    ],
+    [
+      "Reversal",
+      "Fighting",
+      "2",
+      "Physical",
+      "If users HP is lower than targets add 1 die to the dice pool."
+    ],
+    [
+      "Brick Break",
+      "Fighting",
+      "1",
+      "Physical",
+      "This move removes Light Screen and Reflect if successful."
+    ],
+    [
+      "Vacuum Wave",
+      "Fighting",
+      "1",
+      "Special",
+      ""
+    ],
+    [
+      "Mat Block",
+      "Fighting",
+      "1",
+      "Status",
+      "Prevent all damage to user and allies except status effects."
+    ],
+    [
+      "Fire Punch",
+      "Fire",
+      "1",
+      "Physical",
+      "Target is burned on critical."
+    ],
+    [
+      "Eruption",
+      "Fire",
+      "3",
+      "Special",
+      "For each HP target is missing, remove 1 die from this attacks dice pool."
+    ],
+    [
+      "Incinerate",
+      "Fire",
+      "2",
+      "Special",
+      "If target is holding an item it is destroyed and 1 additional damage is dealt."
+    ],
+    [
+      "Fire Lash",
+      "Fire",
+      "2",
+      "Physical",
+      "Remove 1 from target's Defense dice pool."
+    ],
+    [
+      "Gust",
+      "Flying",
+      "1",
+      "Special",
+      "This move ignores airborne Pokemon."
+    ],
+    [
+      "Aerial Ace",
+      "Flying",
+      "1",
+      "Physical",
+      "If no damage would be dealt, deal 1 damage instead."
+    ],
+    [
+      "Acrobatics",
+      "Flying",
+      "1",
+      "Physical",
+      "If user is not holding an item, add 2 dice to this attacks dice pool."
+    ],
+    [
+      "Night Shade",
+      "Ghost",
+      "2",
+      "Special",
+      "Damage caused by this move is equal to users tier."
+    ],
+    [
+      "Shadow Punch",
+      "Ghost",
+      "5",
+      "Physical",
+      "If no damage would be dealt, deal 1 damage instead."
+    ],
+    [
+      "Moongeist Beam",
+      "Ghost",
+      "3",
+      "Special",
+      "This move ignores any defensive abilities."
+    ],
+    [
+      "Vine Whip",
+      "Grass",
+      "1",
+      "Physical",
+      ""
+    ],
+    [
+      "Cotton Spore",
+      "Grass",
+      "2",
+      "Status",
+      "Target and allies remove 2 dice from their Speed dice pools."
+    ],
+    [
+      "Leaf Blade",
+      "Grass",
+      "2",
+      "Physical",
+      "1 less 6 needed for a critical hit."
+    ],
+    [
+      "Horn leech",
+      "Grass",
+      "2",
+      "Physical",
+      "User gains HP equal to half the damage dealt to target."
+    ],
+    [
+      "Trop Kick",
+      "Grass",
+      "",
+      "Physical",
+      ""
+    ],
+    [
+      "Sand Attack",
+      "Ground",
+      "1",
+      "Status",
+      "Roll a d6 and choose evens or odds. If the number rolled matches, the next attack by target misses."
+    ],
+    [
+      "Mud Sport",
+      "Ground",
+      "1",
+      "Status",
+      "Electric-type moves only inflict half damage for the duration user is on the battlefield."
+    ],
+    [
+      "Land's Wrath",
+      "Ground",
+      "2",
+      "Physical",
+      "This move damages all opponents."
+    ],
+    [
+      "Ice Punch",
+      "Ice",
+      "2",
+      "Physical",
+      "Target is frozen on a critical hit."
+    ],
+    [
+      "Sheer Cold",
+      "Ice",
+      "2",
+      "Special",
+      ""
+    ],
+    [
+      "Freeze-Dry",
+      "Ice",
+      "2",
+      "Special",
+      "If target is a Water-type, ice moves are now Super Effective against it."
+    ],
+    [
+      "Pound",
+      "Normal",
+      "1",
+      "Physical",
+      ""
+    ],
+    [
+      "Swords Dance",
+      "Normal",
+      "1",
+      "Status",
+      "User adds 2 to their Attack dice pool."
+    ],
+    [
+      "Horn Drill",
+      "Normal",
+      "3",
+      "Physical",
+      "If user rolls three 6's opponent faints, otherwise this move fails."
+    ],
+    [
+      "Roar",
+      "Normal",
+      "1",
+      "Status",
+      "In a wild Pokemon encounter: If user is a lower tier than target this move fails, otherwise wild Pokemon flees.\nIn a trainer battle: Target is switched out for the next Pokemon on opposing trainers team."
+    ],
+    [
+      "Mimic",
+      "Normal",
+      "1",
+      "Status",
+      "Choose a move from targets moveset and add it to users moveset in place of Mimic."
+    ],
+    [
+      "Metronome",
+      "Normal",
+      "1",
+      "Status",
+      ""
+    ],
+    [
+      "Lovely Kiss",
+      "Normal",
+      "1",
+      "Status",
+      "Target falls asleep."
+    ],
+    [
+      "Tri Attack",
+      "Normal",
+      "2",
+      "Special",
+      "If 3 or more damage would be dealt, roll a d3 to determine which status ailment is afflicted:\n1-Paralyzed\n2-Burned\n3-Frozen"
+    ],
+    [
+      "Protect",
+      "Normal",
+      "1",
+      "Status",
+      "User puts up a protective barrier that prevents the next attack from damaging the user."
+    ],
+    [
+      "Mean Look",
+      "Normal",
+      "1",
+      "Status",
+      "Target cannot switch out."
+    ],
+    [
+      "Encore",
+      "Normal",
+      "1",
+      "Status",
+      "If successful opponent has to use their last move for each round Encore is successful."
+    ],
+    [
+      "Spit Up",
+      "Normal",
+      "1",
+      "Special",
+      "User adds dice to this attack equal to the amount of times they've stockpiled. If user hasn't stockpiled, this move fails."
+    ],
+    [
+      "Yawn",
+      "Normal",
+      "1",
+      "Status",
+      "Target falls asleep at the end of their next turn."
+    ],
+    [
+      "Odor Sleuth",
+      "Normal",
+      "1",
+      "Status",
+      "Target Ghost-Type Pokemon is vulnerable to Normal-type and Fighting-type moves for 1 round."
+    ],
+    [
+      "Lucky Chant",
+      "Normal",
+      "2",
+      "Status",
+      "Prevent Critical Hits on user for 5 rounds."
+    ],
+    [
+      "Simple Beam",
+      "Normal",
+      "1",
+      "Status",
+      "Target doubles any stat increases for the duration they're on the battlefield."
+    ],
+    [
+      "Work Up",
+      "Normal",
+      "1",
+      "Status",
+      "Add 1 to targets Attack and Special Attack dice pools."
+    ],
+    [
+      "Celebrate",
+      "Normal",
+      "1",
+      "Status",
+      "User turns into a wrapped present before popping out with lots of fan fair."
+    ],
+    [
+      "Teatime",
+      "Normal",
+      "1",
+      "Status",
+      "All Pokemon on the battlefield eat their held berries. This move fails on any Pokemon not holding a berry."
+    ],
+    [
+      "Poison Sting",
+      "Poison",
+      "1",
+      "Physical",
+      "If 3 or more damage would be dealt, target is poisoned."
+    ],
+    [
+      "Poison Tail",
+      "Poison",
+      "1",
+      "Physical",
+      "If 3 or more damage would be dealt, the target is poisoned. 1 less 6 needed for a critical hit."
+    ],
+    [
+      "Clear Smog",
+      "Poison",
+      "2",
+      "Special",
+      "If successful, target loses all buffs and their stats return to their starting values."
+    ],
+    [
+      "Psybeam",
+      "Psychic",
+      "2",
+      "Special",
+      "Target is confused on a critical hit."
+    ],
+    [
+      "Amnesia",
+      "Psychic",
+      "1",
+      "Status",
+      "Add 2 dice to user's Special Defense dice pool."
+    ],
+    [
+      "Skill Swap",
+      "Psychic",
+      "",
+      "Status",
+      ""
+    ],
+    [
+      "Healing Wish",
+      "Psychic",
+      "2",
+      "Status",
+      "User immediately faints. The next Pokemon to switch in will be fully healed and all status effects removed."
+    ],
+    [
+      "Lunar Dance",
+      "Psychic",
+      "2",
+      "Status",
+      "User immediately faints. Next Pokemon sent out will have its HP restored."
+    ],
+    [
+      "Heal Pulse",
+      "Psychic",
+      "1",
+      "Status",
+      "Heal target %50 of their max HP. User cannot target themselves."
+    ],
+    [
+      "Glitzy Glow",
+      "Psychic",
+      "2",
+      "Special",
+      "User deals damage and then receives the same effect as Light Screen."
+    ],
+    [
+      "Rock Throw",
+      "Rock",
+      "1",
+      "Physical",
+      ""
+    ],
+    [
+      "Stone Edge",
+      "Rock",
+      "3",
+      "Physical",
+      "1 less 6 needed for a Critical Hit."
+    ],
+    [
+      "Steel Wing",
+      "Steel",
+      "2",
+      "Physical",
+      "If 3 or more damage would be dealt, add 1 die to users Defense dice pool."
+    ],
+    [
+      "Mirror Shot",
+      "Steel",
+      "2",
+      "Special",
+      "If 3 or more damage would be dealt, remove 2 dice from targets next attack."
+    ],
+    [
+      "Anchor Shot",
+      "Steel",
+      "2",
+      "Physical",
+      "Target cannot switch out or flee."
+    ],
+    [
+      "Water Gun",
+      "Water",
+      "1",
+      "Special",
+      ""
+    ],
+    [
+      "Rain Dance",
+      "Water",
+      "1",
+      "Status",
+      "The battlefield becomes rainy for 5 rounds. Water-type attacks add 2 dice to their dice pools. Fire-type attacks remove 2 dice."
+    ],
+    [
+      "Aqua Jet",
+      "Water",
+      "1",
+      "Physical",
+      ""
+    ],
+    [
+      "Splishy Splash",
+      "Water",
+      "1",
+      "Special",
+      "If 3 or more damage is dealt, target is paralyzed."
+    ],
+    [
+      "Max Flare",
+      "Fire",
+      "D",
+      "Physical",
+      "The sun intensifies for 5 turns. During this time add 1 die to each Fire-type move."
+    ],
+    [
+      "Max Starfall",
+      "Fairy",
+      "D",
+      "Physical",
+      "The battlefield becomes misty for 5 turns. Add 1 die to each Fairy-type move during this time."
+    ],
+    [
+      "G-Max Befuddle",
+      "Bug",
+      "Butterfree",
+      "Physical",
+      "If this attack hits, roll a d6;\n1-2: Target Poisoned\n3-4: Target Paralyzed\n5-6: Target Sleeps"
+    ],
+    [
+      "G-Max Terror",
+      "Ghost",
+      "Gengar",
+      "Physical",
+      "Target Pokemon cannot escape or switch out."
+    ],
+    [
+      "G-Max Smite",
+      "Fairy",
+      "Hatterene",
+      "Physical",
+      "Target is confused."
+    ],
+    [
+      "G-Max Sweetness",
+      "Grass",
+      "Appletun",
+      "Physical",
+      "Ally Pokemon remove any status effects."
+    ],
+    [
+      "Breakneck Blitz",
+      "Normalium Z",
+      "Z-1",
+      "Either",
+      ""
+    ],
+    [
+      "Hydro Vortex",
+      "Waterium Z",
+      "Z-1",
+      "Either",
+      ""
+    ],
+    [
+      "Catastropika",
+      "Pikanium Z",
+      "Z-2",
+      "Physical",
+      ""
+    ],
+    [
+      "Pin Missile",
+      "Bug",
+      "1",
+      "Physical",
+      "Roll this attack up to 5 times."
+    ],
+    [
+      "X-Scissor",
+      "Bug",
+      "2",
+      "Physical",
+      ""
+    ],
+    [
+      "Double Kick",
+      "Fighting",
+      "1",
+      "Physical",
+      ""
+    ],
+    [
+      "Mach Punch",
+      "Fighting",
+      "1",
+      "Physical",
+      ""
+    ],
+    [
+      "Arm Thrust",
+      "Fighting",
+      "1",
+      "Physical",
+      "Roll this attack up to 5 times."
+    ],
+    [
+      "Focus Blast",
+      "Fighting",
+      "3",
+      "Special",
+      "If 3 or more damage is dealt, remove 1 die from target's Special Defense dice pool."
+    ],
+    [
+      "Power-Up Punch",
+      "Fighting",
+      "1",
+      "Physical",
+      "If successful add 1 die to users Attack dice pool."
+    ],
+    [
+      "Ember",
+      "Fire",
+      "1",
+      "Special",
+      "If 3 or more damage would be dealt, target is burned."
+    ],
+    [
+      "Blaze Kick",
+      "Fire",
+      "2",
+      "Physical",
+      "Critical hit on just two sixes. Target is burned on a critical"
+    ],
+    [
+      "Inferno",
+      "Fire",
+      "2",
+      "Special",
+      "If successful target is burned."
+    ],
+    [
+      "Burn Up",
+      "Fire",
+      "2",
+      "Special",
+      "This move thaws the User if frozen. After a successful hit, user loses it's Fire-typing. This move fails if user is not a Fire-type."
+    ],
+    [
+      "Wing Attack",
+      "Flying",
+      "2",
+      "Physical",
+      ""
+    ],
+    [
+      "Bounce",
+      "Flying",
+      "2",
+      "Physical",
+      "Target becomes airborne for one round, attack on the second round. If 3 or more damage is dealt target is paralyzed."
+    ],
+    [
+      "Hurricane",
+      "Flying",
+      "",
+      "Special",
+      "If 3 or more damage would be dealt, target is confused. If Sunny, 5 damage needs to be dealt to confuse target. If it is raining this move hits automatically. Airborne Pokemon are automatically confused."
+    ],
+    [
+      "Confuse Ray",
+      "Ghost",
+      "1",
+      "Status",
+      "Target becomes confused."
+    ],
+    [
+      "Shadow Claw",
+      "Ghost",
+      "1",
+      "Physical",
+      "Critical hits require 1 less 6."
+    ],
+    [
+      "Poltergeist",
+      "Ghost",
+      "2",
+      "Physical",
+      "If successful, consume target's held item. This move fails if target is not holding an item."
+    ],
+    [
+      "Absorb",
+      "Grass",
+      "1",
+      "Special",
+      "User gains HP equal to half damage dealt."
+    ],
+    [
+      "Giga Drain",
+      "Grass",
+      "2",
+      "Special",
+      "User gains HP equal to half the damage dealt."
+    ],
+    [
+      "Worry Seed",
+      "Grass",
+      "1",
+      "Status",
+      "Target Pokemon cannot be put to sleep."
+    ],
+    [
+      "Leaf Tornado",
+      "Grass",
+      "2",
+      "Special",
+      "Target and allies remove 2 dice from their next roll."
+    ],
+    [
+      "Sappy Seed",
+      "Grass",
+      "",
+      "Physical",
+      ""
+    ],
+    [
+      "Earthquake",
+      "Ground",
+      "3",
+      "Physical",
+      "This attack affects all Pokemon on the battlefield and ignores dig."
+    ],
+    [
+      "Rapid Spin",
+      "Normal",
+      "1",
+      "Physical",
+      "User is no longer affected by Binding moves."
+    ],
+    [
+      "Swallow",
+      "Normal",
+      "2",
+      "Status",
+      "This moves effect is based on their stockpile count:\n1-5 HP healed\n2-Half of Max HP\n3-Fully healed"
+    ],
+    [
+      "Endeavor",
+      "Normal",
+      "1",
+      "Physical",
+      "If successful, target Pokemon's health is made equal to users. If users HP is higher, this move fails."
+    ],
+    [
+      "Tickle",
+      "Normal",
+      "1",
+      "Status",
+      "Remove 1 die from target's Attack and Defense dice pools."
+    ],
+    [
+      "Me First",
+      "Normal",
+      "2",
+      "Status",
+      "If opponent attacks with a damage-dealing move and goes first, user goes first, using targets selected move and add 2 to the dice pool."
+    ],
+    [
+      "Entrainment",
+      "Normal",
+      "1",
+      "Status",
+      "Add 1 die to users Special Defense dice pool."
+    ],
+    [
+      "Tail Slap",
+      "Normal",
+      "1",
+      "Physical",
+      "Roll this attack up to 5 times."
+    ],
+    [
+      "Hold Hands",
+      "Normal",
+      "1",
+      "Status",
+      "User holds hands with an ally. Only useable in multi-battles."
+    ],
+    [
+      "Court Change",
+      "Normal",
+      "2",
+      "Status",
+      "User and their allies switch battlefields with opponents causing things like barriers and entry hazards to switch sides."
+    ],
+    [
+      "Acid",
+      "Poison",
+      "1",
+      "Special",
+      "If 3 or more damage would be dealt, remove 1 from target's Special Defense dice pool."
+    ],
+    [
+      "Gastro Acid",
+      "Poison",
+      "1",
+      "Status",
+      "Target cannot increase their stats for one round."
+    ],
+    [
+      "Belch",
+      "Poison",
+      "2",
+      "Special",
+      "Move cannot be used if user has not eaten a berry this combat."
+    ],
+    [
+      "Confusion",
+      "Psychic",
+      "1",
+      "Special",
+      "Target is confused on a critical hit."
+    ],
+    [
+      "Kinesis",
+      "Psychic",
+      "2",
+      "Status",
+      "Target's attacks have a 1 die penalty."
+    ],
+    [
+      "Imprison",
+      "Psychic",
+      "2",
+      "Status",
+      "Target cannot use any moves that user also knows."
+    ],
+    [
+      "Psycho Shift",
+      "Psychic",
+      "2",
+      "Status",
+      "User transfers its status effects to target Pokemon."
+    ],
+    [
+      "Guard Split",
+      "Psychic",
+      "2",
+      "Status",
+      "Change users Defense and Special Defense stats to the average of user and targets."
+    ],
+    [
+      "Heart Stamp",
+      "Psychic",
+      "1",
+      "Physical",
+      "If 3 or more damage is dealt, target flinches."
+    ],
+    [
+      "Magic Powder",
+      "Psychic",
+      "1",
+      "Status",
+      "Target's typing changes too pure psychic."
+    ],
+    [
+      "Rock Slide",
+      "Rock",
+      "2",
+      "Physical",
+      "If 3 or more damage would be dealt, target flinches."
+    ],
+    [
+      "Stealth Rock",
+      "Rock",
+      "1",
+      "Status",
+      "When an enemy Pokemon enters the battlefield, they take 1d3 damage."
+    ],
+    [
+      "String Shot",
+      "Bug",
+      "1",
+      "Status",
+      "Target suffers -1 to their Speed."
+    ],
+    [
+      "Bug Buzz",
+      "Bug",
+      "1",
+      "Special",
+      "Remove 1 die from target's special defense dice pool on critical."
+    ],
+    [
+      "Fell Stinger",
+      "Bug",
+      "2",
+      "Physical",
+      "If this move results in a K.O. add 2 dice to the Attack dice pool."
+    ],
+    [
+      "Feint Attack",
+      "Dark",
+      "2",
+      "Physical",
+      "If no damage would be dealt, instead deal 1 damage."
+    ],
+    [
+      "Fake Tears",
+      "Dark",
+      "2",
+      "Status",
+      "Remove 2 dice from target's Special Defense dice pool."
+    ],
+    [
+      "Nasty Plot",
+      "Dark",
+      "2",
+      "Status",
+      "User adds 2 dice to their Special Attack pool."
+    ],
+    [
+      "Darkest Lariat",
+      "Dark",
+      "2",
+      "Physical",
+      "Target rolls their base stats in defense as this move ignores all buffs."
+    ],
+    [
+      "Wicked Blow",
+      "Dark",
+      "3",
+      "Physical",
+      "This attack will always crit."
+    ],
+    [
+      "Dragon Breath",
+      "Dragon",
+      "1",
+      "Special",
+      "If 3 or more damage is dealt, target is paralyzed."
+    ],
+    [
+      "Core Enforcer",
+      "Dragon",
+      "1",
+      "Special",
+      ""
+    ],
+    [
+      "Dragon Rush",
+      "Dragon",
+      "2",
+      "Physical",
+      "If 3 or more damage is inflicted the target flinches."
+    ],
+    [
+      "Thunderbolt",
+      "Electric",
+      "2",
+      "Special",
+      "Target is paralyzed on critical."
+    ],
+    [
+      "Discharge",
+      "Electric",
+      "2",
+      "Special",
+      "If 3 or more successes are rolled, target is paralyzed."
+    ],
+    [
+      "Electrify",
+      "Electric",
+      "2",
+      "Status",
+      "Until the user's next turn, any damage inflicted by the target is Electric-Type damage instead of the moves usual typing."
+    ],
+    [
+      "Bolt Beak",
+      "Electric",
+      "3",
+      "Physical",
+      "If user goes first or opponent switched in a different Pokemon, double the damage of this attack."
+    ],
+    [
+      "Moonlight",
+      "Fairy",
+      "1",
+      "Status",
+      "User gains HP equal to half its full amount."
+    ],
+    [
+      "Aromatic Mist",
+      "Fairy",
+      "1",
+      "Status",
+      "User and Allies add 1 to their special defense dice pool."
+    ],
+    [
+      "Spirit Break",
+      "Fairy",
+      "2",
+      "Physical",
+      "Target removes 1 from their Special Attack dice pool."
+    ],
+    [
+      "Jump Kick",
+      "Fighting",
+      "2",
+      "Physical",
+      "If unsuccessful, user takes 1d3 damage."
+    ],
+    [
+      "Detect",
+      "Fighting",
+      "1",
+      "Status",
+      "Prevent damage from the next attack."
+    ],
+    [
+      "Sky Uppercut",
+      "Fighting",
+      "2",
+      "Physical",
+      "This move ignores airborne Pokemon."
+    ],
+    [
+      "Cotton Guard",
+      "Grass",
+      "2",
+      "Status",
+      "Add 3 dice to the users Defense dice."
+    ],
+    [
+      "Drum Beating",
+      "Grass",
+      "2",
+      "Physical",
+      "Target suffers -1 too their Speed."
+    ],
+    [
+      "Fissure",
+      "Ground",
+      "3",
+      "Physical",
+      "Choose a number between 1 and 6 and roll a d6. If the number matches, target faints."
+    ],
+    [
+      "Mud Shot",
+      "Ground",
+      "1",
+      "Special",
+      "Target prevents half the damage from their next Electric-type attack."
+    ],
+    [
+      "Shore Up",
+      "Ground",
+      "1",
+      "Status",
+      "User heals 1d6. If a sandstorm is active, heal 2d6."
+    ],
+    [
+      "Ice Beam",
+      "Ice",
+      "2",
+      "Special",
+      "Target is frozen on a critical hit."
+    ],
+    [
+      "Avalanche",
+      "Ice",
+      "1",
+      "Physical",
+      "If user took damage this turn add 2 dice to the dice pool."
+    ],
+    [
+      "Aurora Veil",
+      "Ice",
+      "2",
+      "Status",
+      "Physical and Special attacks that hit user do half damage for 5 rounds."
+    ],
+    [
+      "Comet Punch",
+      "Normal",
+      "1",
+      "Physical",
+      "Roll this attack up to 5 times."
+    ],
+    [
+      "Whirlwind",
+      "Normal",
+      "1",
+      "Status",
+      "If encountering a wild Pokemon, the battle ends. In a trainer battle, the active Pokemon will be switched for the next on on the trainers team."
+    ],
+    [
+      "Body Slam",
+      "Normal",
+      "2",
+      "Physical",
+      "If 3 or more damage would be dealt, target is paralyzed."
+    ],
+    [
+      "Supersonic",
+      "Normal",
+      "1",
+      "Status",
+      "Target becomes confused."
+    ],
+    [
+      "Double Team",
+      "Normal",
+      "1",
+      "Status",
+      "User adds 1 die to its next Defensive roll."
+    ],
+    [
+      "Egg Bomb",
+      "Normal",
+      "2",
+      "Physical",
+      "Add 1 to the Attack dice pool if Pokemon is holding an egg or egg-like object."
+    ],
+    [
+      "Dizzy Punch",
+      "Normal",
+      "1",
+      "Physical",
+      "If 3 or more damage is dealt, target becomes confused."
+    ],
+    [
+      "Slash",
+      "Normal",
+      "2",
+      "Physical",
+      "1 less 6 needed for a Critical Hit."
+    ],
+    [
+      "Belly Drum",
+      "Normal",
+      "2",
+      "Status",
+      "User loses half their max HP and adds 6 dice to their attack dice pool. If user has less than half their max HP this move fails."
+    ],
+    [
+      "Sleep Talk",
+      "Normal",
+      "1",
+      "Status",
+      "Only usable if the user is asleep. User selects a random move from its moveset and uses it despite being asleep."
+    ],
+    [
+      "Sweet Scent",
+      "Normal",
+      "2",
+      "Status",
+      "Remove 2 dice from targets next Defensive roll."
+    ],
+    [
+      "Facade",
+      "Normal",
+      "2",
+      "Physical",
+      "If the target is poisoned, paralyzed, or burned, add 5 to the dice pool for this attack."
+    ],
+    [
+      "Refresh",
+      "Normal",
+      "1",
+      "Status",
+      "User is cured of Poison, Burn, or Paralysis."
+    ],
+    [
+      "Expanding Force",
+      "Psychic",
+      "2",
+      "Special",
+      "If Psychic Terrain is active add 2 too this attack's dice pool."
+    ],
+    [
+      "Sandstorm",
+      "Rock",
+      "1",
+      "Status",
+      "A sandstorm takes over the battlefield for 5 turns. Pokemon that are not Ground, Rock, or Steel-type take 1d3 damage per turn."
+    ],
+    [
+      "Head Smash",
+      "Rock",
+      "3",
+      "Physical",
+      "1d3 recoil damage."
+    ],
+    [
+      "Metal Claw",
+      "Steel",
+      "1",
+      "Physical",
+      "If 3 or more damage would be dealt, target removes 1 die from their Attack dice pool."
+    ],
+    [
+      "Iron Head",
+      "Steel",
+      "2",
+      "Physical",
+      "If 3 or more damage would be dealt, target flinches."
+    ],
+    [
+      "Sunsteel Strike",
+      "Steel",
+      "3",
+      "Physical",
+      "This move ignores all buffs target has, forcing them to roll defensively using their base value."
+    ],
+    [
+      "Surf",
+      "Water",
+      "2",
+      "Special",
+      "If target is submerged with a move like Dive, damage is doubled."
+    ],
+    [
+      "Dive",
+      "Water",
+      "2",
+      "Physical",
+      "User disappears underwater for 1 round, attacking on the second."
+    ],
+    [
+      "Scald",
+      "Water",
+      "2",
+      "Special",
+      "If 3 or more damage would be dealt, target is burned."
+    ],
+    [
+      "Snipe Shot",
+      "Water",
+      "3",
+      "Special",
+      "One less 6 needed for a critical hit."
+    ],
+    [
+      "Max Lightning",
+      "Electric",
+      "D",
+      "Physical",
+      "The battlefield becomes electrified for 5 turns. Add 1 die to each Electric-type move during this time."
+    ],
+    [
+      "Max Mindstorm",
+      "Psychic",
+      "D",
+      "Physical",
+      "The battlefield gets weird. Add 1 die to each Psychic-type move during this time."
+    ],
+    [
+      "G-Max Centiferno",
+      "Fire",
+      "Centiskorch",
+      "Physical",
+      "Target takes 1d3 damage at the end of each round for 4 rounds."
+    ],
+    [
+      "G-Max Malodor",
+      "Poison",
+      "Garbodor",
+      "Physical",
+      "Target is poisoned."
+    ],
+    [
+      "G-Max Gravitas",
+      "Psychic",
+      "Orbeetle",
+      "Physical",
+      "Remove 1 die from opponents attacks for 3 rounds."
+    ],
+    [
+      "G-Max Vine Lash",
+      "Grass",
+      "Venusaur",
+      "Physical",
+      "Target takes 1d3 damage at the end of each round for 4 rounds."
+    ],
+    [
+      "Supersonic Skystrike",
+      "Flyinium Z",
+      "Z-1",
+      "Either",
+      ""
+    ],
+    [
+      "Gigavolt Havoc",
+      "Electrium Z",
+      "Z-1",
+      "Either",
+      ""
+    ],
+    [
+      "Extreme Evoboost",
+      "Eevium Z",
+      "Z-2",
+      "Status",
+      "Add 2 dice to each base stat."
+    ],
+    [
+      "Leech Life",
+      "Bug",
+      "1",
+      "Physical",
+      "User gains HP equal to half the damage inflicted."
+    ],
+    [
+      "Bug Bite",
+      "Bug",
+      "1",
+      "Physical",
+      "On a successful hit, if target is holding a berry, user consumes it and gains it affects."
+    ],
+    [
+      "Dynamic Punch",
+      "Fighting",
+      "2",
+      "Physical",
+      "Target becomes confused on a successful attack."
+    ],
+    [
+      "Bulk Up",
+      "Fighting",
+      "1",
+      "Status",
+      "Add 1 die to the Attack and Defense dice pool."
+    ],
+    [
+      "Low Sweep",
+      "Fighting",
+      "1",
+      "Physical",
+      "If successful, target suffers -1 to their speed."
+    ],
+    [
+      "Octolock",
+      "Fighting",
+      "2",
+      "Status",
+      "Target cannot switch out. At the end of each round target removes 1 from their Defense and Special Defense dice pools."
+    ],
+    [
+      "Fire Spin",
+      "Fire",
+      "1",
+      "Special",
+      "Target Pokemon must make a defense roll at the end of each turn. If target fails they cannot escape this move and suffer 1d6 damage."
+    ],
+    [
+      "Overheat",
+      "Fire",
+      "2",
+      "Special",
+      "If successful, remove 2 dice from targets Special Attack dice pool."
+    ],
+    [
+      "Heat Crash",
+      "Fire",
+      "1",
+      "Physical",
+      "If target is heavier than user, add 3 to this attacks dice pool."
+    ],
+    [
+      "Mind Blown",
+      "Fire",
+      "3",
+      "Special",
+      "User takes damage equal to half their max HP."
+    ],
+    [
+      "Peck",
+      "Flying",
+      "1",
+      "Physical",
+      ""
+    ],
+    [
+      "Pluck",
+      "Flying",
+      "1",
+      "Physical",
+      "User steals targets held item and gains its effect. This effect only works if user is not holding and item already."
+    ],
+    [
+      "Dragon Ascent",
+      "Flying",
+      "3",
+      "Physical",
+      "User removes 1 die from their Defense and Special Defense dice pools at the end of the turn."
+    ],
+    [
+      "Nightmare",
+      "Ghost",
+      "2",
+      "Status",
+      "Can only affect sleeping Pokemon. Sleeping Pokemon take 1d6 damage at the end of each turn they are asleep."
+    ],
+    [
+      "Ominous Wind",
+      "Ghost",
+      "2",
+      "Special",
+      "On critical, user adds 1 die to each of their stats dice pools."
+    ],
+    [
+      "Spirit Shackle",
+      "Ghost",
+      "2",
+      "Special",
+      "Target Pokemon cannot flee or switch out."
+    ],
+    [
+      "Leech Seed",
+      "Grass",
+      "1",
+      "Status",
+      "Target becomes seeded. At the end of each turn target loses 1 HP and user gains 1 HP. Leech seen ends when target faints or is returned."
+    ],
+    [
+      "Ingrain",
+      "Grass",
+      "1",
+      "Status",
+      "User gains 1 HP at the end of each round cannot be switched out."
+    ],
+    [
+      "Energy Ball",
+      "Grass",
+      "2",
+      "Special",
+      "If 3 or more damage is dealt, remove 1 die from target's Special Defense dice pool."
+    ],
+    [
+      "Forest's Curse",
+      "Grass",
+      "1",
+      "Status",
+      "Target gains Grass-type for 5 rounds in addition to its other types."
+    ],
+    [
+      "Snap Trap",
+      "Grass",
+      "2",
+      "Physical",
+      "In addition to this attack, target suffers d3 damage at the end of each round for d3 rounds."
+    ],
+    [
+      "Dig",
+      "Ground",
+      "2",
+      "Physical",
+      "Target burrows underground for 1 turn, attacking on the second."
+    ],
+    [
+      "Earth Power",
+      "Ground",
+      "3",
+      "Special",
+      "Target and allies remove 1 die from their Special Defense dice pool."
+    ],
+    [
+      "Smelling Salts",
+      "Normal",
+      "2",
+      "Physical",
+      "If target is paralyzed, add 3 to this attacks dice pool and cure target of paralysis."
+    ],
+    [
+      "Howl",
+      "Normal",
+      "1",
+      "Status",
+      "Add 1 to users Attack dice pool."
+    ],
+    [
+      "Last Resort",
+      "Normal",
+      "2",
+      "Physical",
+      "This move can only be selected if the user has used all other moves in its moveset before. Add 3 to the dice pool for this attack."
+    ],
+    [
+      "Round",
+      "Normal",
+      "1",
+      "Special",
+      "Add 1 to this attacks dice pool for each time round has been used by an ally or the user."
+    ],
+    [
+      "Techno Blast",
+      "Normal",
+      "2",
+      "Special",
+      "This moves elemental type is determined by the type of drive held by user."
+    ],
+    [
+      "Spotlight",
+      "Normal",
+      "1",
+      "Status",
+      "All opponents target user till the end of next turn."
+    ],
+    [
+      "Secret Power",
+      "Normal",
+      "2",
+      "Physical",
+      "The effect of this move is dependant on the terrain the user is in:\nBuilding, Roads, and Plain terrain: Target is paralyzed\nCave: Causes target to flinch\nSand, dirt, and rocky: Remove 1 die from target’s next attack\nWater: Remove 1 die from targets attack dice pool\nSnow and Ice: Target is frozen\nVolcanic: Target is burned\nUltra Space: Remove 1 die from target’s defense dice pool\nGrassy: Target is put to sleep\nMisty Terrain: Remove 1 die from targets special attack dice pool\nElectric Terrain: Target is paralyzed\nPsychic Terrain: Remove 1 from target’s speed dice pool"
+    ],
+    [
+      "Toxic",
+      "Poison",
+      "1",
+      "Status",
+      "Target is badly poisoned."
+    ],
+    [
+      "Poison Jab",
+      "Poison",
+      "2",
+      "Physical",
+      "If 3 or more damage would be dealt, target is poisoned."
+    ],
+    [
+      "Baneful Bunker",
+      "Poison",
+      "2",
+      "Status",
+      "User prevents all damage for this turn. If an opponent uses a Physical move on user, they are poisoned."
+    ],
+    [
+      "Hypnosis",
+      "Psychic",
+      "1",
+      "Status",
+      "Target falls asleep."
+    ],
+    [
+      "Psywave",
+      "Psychic",
+      "2",
+      "Special",
+      "If successful with an odd number of successes, target takes half the damage it would otherwise. If successful with an even number of successes, double the damage."
+    ],
+    [
+      "Mist Ball",
+      "Psychic",
+      "2",
+      "Special",
+      "If successful with an even number of successes, target removes 1 die from its Special Attack dice pool."
+    ],
+    [
+      "Power Trick",
+      "Psychic",
+      "1",
+      "Status",
+      "User switches their current Attack and Defense stats."
+    ],
+    [
+      "Wonder Room",
+      "Psychic",
+      "1",
+      "Status",
+      "For 5 rounds, Defense and Special Defense stat pools are switched."
+    ],
+    [
+      "Hyperspace Hole",
+      "Psychic",
+      "3",
+      "Special",
+      "This move always hits unless target is in a semi-invulnerable state."
+    ],
+    [
+      "Freezing Glare",
+      "Psychic",
+      "2",
+      "Special",
+      "If 3 or more damage would be dealt, target is frozen."
+    ],
+    [
+      "Rollout",
+      "Rock",
+      "1",
+      "Physical",
+      "User uses Rollout until they miss or target faints. Add 1 die to each successive turn that Rollout is used."
+    ],
+    [
+      "Wide Guard",
+      "Rock",
+      "3",
+      "Status",
+      "The next damaging or status move that targets this Pokemon or its allies is prevented."
+    ],
+    [
+      "Meteor Mash",
+      "Steel",
+      "2",
+      "Physical",
+      "If 3 or more damage would be dealt, add 1 die to the Attack dice pool."
+    ],
+    [
+      "Magnet Bomb",
+      "Steel",
+      "2",
+      "Physical",
+      "If no damage would be dealt, deal 1 damage instead."
+    ],
+    [
+      "Infestation",
+      "Bug",
+      "1",
+      "Special",
+      "Target Pokemon must make a defense roll at the end of each turn. On failure they suffer 1d6 damage. If successful, target escapes this move."
+    ],
+    [
+      "Crunch",
+      "Dark",
+      "1",
+      "Physical",
+      "Target suffers -1 to Defense on critical."
+    ],
+    [
+      "Assurance",
+      "Dark",
+      "2",
+      "Physical",
+      "If target has already been damaged this round they suffer a -1 penalty to their dice pool."
+    ],
+    [
+      "Hone Claws",
+      "Dark",
+      "1",
+      "Status",
+      "User adds 1 to their Attack pool."
+    ],
+    [
+      "Power Trip",
+      "Dark",
+      "1",
+      "Physical",
+      "Add 1 dice to this attack's dice pool for each bonus to each of the users stats."
+    ],
+    [
+      "Dragon Claw",
+      "Dragon",
+      "1",
+      "Physical",
+      ""
+    ],
+    [
+      "Dragon Hammer",
+      "Dragon",
+      "2",
+      "Physical",
+      ""
+    ],
+    [
+      "Thunder",
+      "Electric",
+      "2",
+      "Special",
+      "If 3 or more damage is dealt, target is Paralyzed. If target is airborne and no damage would be inflicted, inflict 1 damage instead."
+    ],
+    [
+      "Electro Ball",
+      "Electric",
+      "2",
+      "Special",
+      "Add dice to this attacks dice pool equal to the users speed."
+    ],
+    [
+      "Magnetic Flux",
+      "Electric",
+      "",
+      "Status",
+      ""
+    ],
+    [
+      "Overdrive",
+      "Electric",
+      "2",
+      "Special",
+      ""
+    ],
+    [
+      "Draining Kiss",
+      "Fairy",
+      "1",
+      "Special",
+      "User gains HP equal to half the damage dealt."
+    ],
+    [
+      "Dazzling Gleam",
+      "Fairy",
+      "2",
+      "Special",
+      ""
+    ],
+    [
+      "Misty Explosion",
+      "Fairy",
+      "3",
+      "Special",
+      "User faints. If Misty Terrain is active double this attacks damage."
+    ],
+    [
+      "Submission",
+      "Fighting",
+      "2",
+      "Physical",
+      "1d3 recoil damage."
+    ],
+    [
+      "Vital Throw",
+      "Fighting",
+      "1",
+      "Physical",
+      "This move goes last. If no damage would be inflicted, inflict 1 damage instead."
+    ],
+    [
+      "Wake-Up Slap",
+      "Fighting",
+      "1",
+      "Physical",
+      "If target is asleep add 3 to this attacks dice pool. Target is awakened after this attack."
+    ],
+    [
+      "Quick Guard",
+      "Fighting",
+      "1",
+      "Status",
+      "If user does not go first this round, prevent all damage from first attacker."
+    ],
+    [
+      "Body Press",
+      "Fighting",
+      "2",
+      "Physical",
+      "User uses the Defense stat instead of Attack when using this move."
+    ],
+    [
+      "Fire Blast",
+      "Fire",
+      "2",
+      "Special",
+      "Target is burned on critical."
+    ],
+    [
+      "Flare Blitz",
+      "Fire",
+      "3",
+      "Physical",
+      "If Fusion Bolt was used this round or last round, add 3 to this attacks dice pool. 1d3 recoil damage."
+    ],
+    [
+      "Aurora Beam",
+      "Ice",
+      "1",
+      "Special",
+      "If 3 or more damage is dealt, remove 1 die from targets Attack dice pool."
+    ],
+    [
+      "Ice Fang",
+      "Ice",
+      "2",
+      "Physical",
+      "If 3 or more damage would be dealt, flip a coin to determine if target is frozen or flinches. On a critical target suffers both effects."
+    ],
+    [
+      "Triple Axel",
+      "Ice",
+      "2",
+      "Physical",
+      "Roll this attack up too 3 times, adding 1 die too each successive attack."
+    ],
+    [
+      "Pay Day",
+      "Normal",
+      "2",
+      "Physical",
+      "If successful, 2d6 coins are scattered on the ground. The winner of the battle claims these coins."
+    ],
+    [
+      "Slam",
+      "Normal",
+      "2",
+      "Physical",
+      ""
+    ],
+    [
+      "Take Down",
+      "Normal",
+      "2",
+      "Physical",
+      "1d3 recoil damage."
+    ],
+    [
+      "Disable",
+      "Normal",
+      "1",
+      "Status",
+      "Disable the next move that does damage to the user."
+    ],
+    [
+      "Harden",
+      "Normal",
+      "1",
+      "Status",
+      "Add 1 to users Defense dice pool."
+    ],
+    [
+      "Skull Bash",
+      "Normal",
+      "2",
+      "Physical",
+      "Add 1 to users Defense dice pool. This move does nothing the turn it is selected. On each subsequent turn this attack will be used until interrupted."
+    ],
+    [
+      "Splash",
+      "Normal",
+      "1",
+      "Status",
+      "This attack does nothing."
+    ],
+    [
+      "Struggle",
+      "Normal",
+      "",
+      "Physical",
+      ""
+    ],
+    [
+      "Perish Song",
+      "Normal",
+      "3",
+      "Status",
+      "All Pokemon on the battlefield have a perish count of 4. At the end of the round, the count goes down by 1. When the count reaches 0 affected Pokemon faint."
+    ],
+    [
+      "Return",
+      "Normal",
+      "1",
+      "Physical",
+      ""
+    ],
+    [
+      "Hidden Power",
+      "Normal",
+      "3",
+      "Special",
+      "Even though Hidden Power is a Normal-type move, its typing matches whatever the primary type of the user is."
+    ],
+    [
+      "Follow Me",
+      "Normal",
+      "1",
+      "Status",
+      "All opponents will target user until end of next turn."
+    ],
+    [
+      "Camouflage",
+      "Normal",
+      "1",
+      "Status",
+      "Users type changes to match the battlefield."
+    ],
+    [
+      "Covet",
+      "Normal",
+      "1",
+      "Physical",
+      "If successful user takes target's held item and gains the benefits from it, only if user is not holding anything."
+    ],
+    [
+      "Giga Impact",
+      "Normal",
+      "3",
+      "Physical",
+      ""
+    ],
+    [
+      "Echoed Voice",
+      "Normal",
+      "2",
+      "Special",
+      "Add 1 to the Special Attack dice pool for each consecutive turn this move is used for a Maximum of 5 turns."
+    ],
+    [
+      "Relic Song",
+      "Normal",
+      "2",
+      "Special",
+      "If 3 or more damage would be dealt, target falls asleep."
+    ],
+    [
+      "Laser Focus",
+      "Normal",
+      "2",
+      "Status",
+      "Users next attack is a critical."
+    ],
+    [
+      "Behemoth Blade",
+      "Steel",
+      "3",
+      "Physical",
+      "If target is dynamaxed, double the damage of this attack."
+    ],
+    [
+      "Withdraw",
+      "Water",
+      "1",
+      "Status",
+      "Add 2 dice to users Defense dice pool."
+    ],
+    [
+      "Water Spout",
+      "Water",
+      "3",
+      "Special",
+      "For every 2 HP lost by user this combat, remove 1 die from this attacks dice pool."
+    ],
+    [
+      "Razor Shell",
+      "Water",
+      "2",
+      "Physical",
+      "If successful with an even number of successes, remove 1 die from target's Defense dice pool."
+    ],
+    [
+      "Life Dew",
+      "Water",
+      "1",
+      "Status",
+      "User and allies heal 1d6."
+    ],
+    [
+      "Max Knuckle",
+      "Fighting",
+      "D",
+      "Physical",
+      "Add 1 to ally Pokemon's Attack dice pool."
+    ],
+    [
+      "Max Quake",
+      "Ground",
+      "D",
+      "Physical",
+      "Add 1 to ally Pokemon's Special Defense dice pool."
+    ],
+    [
+      "G-Max Volt Crash",
+      "Electric",
+      "Pikachu",
+      "Physical",
+      "Target is paralyzed."
+    ],
+    [
+      "G-Max Foam Burst",
+      "Water",
+      "Kingler",
+      "Physical",
+      "Target loses 2 speed."
+    ],
+    [
+      "G-Max Sandblast",
+      "Ground",
+      "Sandaconda",
+      "Physical",
+      "Target suffers 1d3 damage at the end of the round for 5 rounds if they are not a Ground-type."
+    ],
+    [
+      "Tectonic Rage",
+      "Groundinium Z",
+      "Z-1",
+      "Either",
+      ""
+    ],
+    [
+      "Subzero Slammer",
+      "Icium Z",
+      "Z-1",
+      "Either",
+      ""
+    ],
+    [
+      "Sinister Arrow Raid",
+      "Decidium Z",
+      "Z-2",
+      "Physical",
+      ""
+    ],
+    [
+      "Fury Cutter",
+      "Bug",
+      "2",
+      "Physical",
+      "For each successful successive use of this attack add 1 temporary bonus to the dice pool."
+    ],
+    [
+      "Defend Order",
+      "Bug",
+      "1",
+      "Status",
+      "Add 1 die to Defense and Special Defense dice pools."
+    ],
+    [
+      "First Impression",
+      "Bug",
+      "3",
+      "Physical",
+      "This move goes first, even before other moves with priority. This attack always hits but fails if used outside of users first turn on the battlefield."
+    ],
+    [
+      "Beat Up",
+      "Dark",
+      "2",
+      "Physical",
+      "Number of attacks is equal to the number of non-fainted and non-statused Pokemon in users party."
+    ],
+    [
+      "Embargo",
+      "Dark",
+      "2",
+      "Status",
+      "Target is unable to use held items. Embargo can only be used on one target at a time."
+    ],
+    [
+      "Foul Play",
+      "Dark",
+      "2",
+      "Physical",
+      "Use Target's attack stat instead of users when using this move."
+    ],
+    [
+      "Brutal Swing",
+      "Dark",
+      "1",
+      "Physical",
+      "This move damages all opponents."
+    ],
+    [
+      "Dragon Dance",
+      "Dragon",
+      "2",
+      "Status",
+      "Add 1 to users Speed and Attack dice pools."
+    ],
+    [
+      "Mirror Move",
+      "Flying",
+      "1",
+      "Status",
+      "User attacks with the move target used last round and a new target can be chosen. If no damage would be dealt, deal 1 damage instead."
+    ],
+    [
+      "Air Slash",
+      "Flying",
+      "2",
+      "Special",
+      "If 3 or more damage is dealt, target flinches."
+    ],
+    [
+      "Floaty Fall",
+      "Flying",
+      "1",
+      "Physical",
+      "If 3 or more damage is dealt, target flinches."
+    ],
+    [
+      "Spite",
+      "Ghost",
+      "1",
+      "Status",
+      "User disables the move last used by target to damage it."
+    ],
+    [
+      "Hex",
+      "Ghost",
+      "2",
+      "Special",
+      "If target is affected by a status condition, add 3 to this attacks dice pool."
+    ],
+    [
+      "Solar Beam",
+      "Grass",
+      "2",
+      "Special",
+      "Charge for 1 round, attacking on the second. If it is Raining, Sandstorming, or Hailing, remove 2 dice from the dice pool. If Sunny day is active, there is no charge turn."
+    ],
+    [
+      "Aromatherapy",
+      "Grass",
+      "1",
+      "Status",
+      "User and allies remove up to 2 status conditions."
+    ],
+    [
+      "Power Whip",
+      "Grass",
+      "2",
+      "Physical",
+      ""
+    ],
+    [
+      "Grassy Terrain",
+      "Grass",
+      "1",
+      "Status",
+      "The battlefield becomes grassy for 5 rounds. All Pokemon gain 1 HP at the end of each turn. Grass-Type attacks gain 2 dice to their dice pools."
+    ],
+    [
+      "Apple Acid",
+      "Grass",
+      "2",
+      "Special",
+      "Remove 1 from target's Special Defense dice pool."
+    ],
+    [
+      "Bonemerang",
+      "Ground",
+      "2",
+      "Physical",
+      "Roll this attack up to 2 times."
+    ],
+    [
+      "Bulldoze",
+      "Ground",
+      "2",
+      "Physical",
+      "Target and allies remove 1 die from their Speed dice pools."
+    ],
+    [
+      "Scorching Sands",
+      "Ground",
+      "2",
+      "Special",
+      "This move thaws the user and target if either is frozen."
+    ],
+    [
+      "Haze",
+      "Ice",
+      "1",
+      "Status",
+      "Negate all status changes and all Pokemon return to their starting stats."
+    ],
+    [
+      "Frost Breath",
+      "Ice",
+      "1",
+      "Special",
+      "If successful, Frost Breath is a critical hit."
+    ],
+    [
+      "Glacial Lance",
+      "Ice",
+      "3",
+      "Physical",
+      "This move hits all opponents."
+    ],
+    [
+      "Scratch",
+      "Normal",
+      "1",
+      "Physical",
+      ""
+    ],
+    [
+      "Stomp",
+      "Normal",
+      "2",
+      "Physical",
+      "If 3 or more damage would be dealt, target flinches."
+    ],
+    [
+      "Thrash",
+      "Normal",
+      "2",
+      "Physical",
+      "User must use this move for 3 rounds. Add 1 to this attacks dice pool each turn. After this move has finished the user becomes confused."
+    ],
+    [
+      "Hyper Beam",
+      "Normal",
+      "3",
+      "Special",
+      ""
+    ],
+    [
+      "Minimize",
+      "Normal",
+      "1",
+      "Status",
+      "Opponent suffers a -1 dice penalty to their attacks on user."
+    ],
+    [
+      "Purify",
+      "Poison",
+      "1",
+      "Status",
+      "Heal users status condition and regain half their max HP. This move fails if user is not afflicted by a status."
+    ],
+    [
+      "Agility",
+      "Psychic",
+      "1",
+      "Status",
+      "Add 2 dice to users Speed dice pool."
+    ],
+    [
+      "Mirror Coat",
+      "Psychic",
+      "3",
+      "Special",
+      "If user takes damage from a Special Attack, mirror coat deals double that amount of damage to target."
+    ],
+    [
+      "Extrasensory",
+      "Psychic",
+      "2",
+      "Special",
+      "Target flinches on a critical hit."
+    ],
+    [
+      "Guard Swap",
+      "Psychic",
+      "2",
+      "Status",
+      "Swap users Defense and Special Defense stats with targets."
+    ],
+    [
+      "Telekinesis",
+      "Psychic",
+      "1",
+      "Status",
+      "For 3 rounds, target is lifted into the air. Target is invulnerable to Ground-type moves while airborne."
+    ],
+    [
+      "Psychic Terrain",
+      "Psychic",
+      "1",
+      "Status",
+      "The battlefield becomes Psychic Terrain for 5 rounds. Psychic type moves get an additional 3 dice on their attacks."
+    ],
+    [
+      "Rock Tomb",
+      "Rock",
+      "2",
+      "Physical",
+      "If successful target removes 1 die from their Speed dice pool."
+    ],
+    [
+      "Diamond Storm",
+      "Rock",
+      "2",
+      "Physical",
+      "If successful with an even number of successes add 1 die to the Defense dice pool."
+    ],
+    [
+      "Iron Defense",
+      "Steel",
+      "1",
+      "Status",
+      "Add 2 dice to users Defense dice pool."
+    ],
+    [
+      "Heavy Slam",
+      "Steel",
+      "1",
+      "Physical",
+      "If user is heavier than target, add 2 dice to this attacks dice pool."
+    ],
+    [
+      "Behemoth Bash",
+      "Steel",
+      "3",
+      "Physical",
+      "If target is dynamaxed, double the damage of this attack."
+    ],
+    [
+      "Waterfall",
+      "Water",
+      "2",
+      "Physical",
+      "If 3 or more damage would be dealt, target flinches."
+    ],
+    [
+      "Muddy Water",
+      "Water",
+      "2",
+      "Special",
+      "If 3 or more damage would be dealt, remove 1 die from the targets next attack."
+    ],
+    [
+      "Steam Eruption",
+      "Water",
+      "3",
+      "Special",
+      "If user is frozen they thaw. If 3 or more damage is dealt, target is burned."
+    ],
+    [
+      "Flip Turn",
+      "Water",
+      "2",
+      "Physical",
+      "After dealing damage, user switches out with another member of the Trainer's party."
+    ],
+    [
+      "Max Phantasm",
+      "Ghost",
+      "D",
+      "Physical",
+      "Remove 1 from target's Defense stat."
+    ],
+    [
+      "Max Darkness",
+      "Dark",
+      "D",
+      "Physical",
+      "Remove 1 from target's Special Defense dice pool."
+    ],
+    [
+      "G-Max Stun Shock",
+      "Electric",
+      "Toxtricity",
+      "Physical",
+      "On a successful hit roll a die. On an odd number target is poisoned, if even, target is paralyzed."
+    ],
+    [
+      "G-Max Hydrosnipe",
+      "Water",
+      "Inteleon",
+      "Physical",
+      "When target rolls for defense, any additional buffs are ignored and only the base value is rolled."
+    ],
+    [
+      "G-Max Snooze",
+      "Dark",
+      "Grimmsnarl",
+      "Physical",
+      "On targets next turn they fall asleep."
+    ],
+    [
+      "Nuzzle",
+      "Electric",
+      "1",
+      "Physical",
+      "If successful target is paralyzed."
+    ],
+    [
+      "Thunder Cage",
+      "Electric",
+      "3",
+      "Special",
+      "On a successful hit, Thunder Cage deals an additional 1d6 damage for d3 rounds too target at the end of each round."
+    ],
+    [
+      "Flower Shield",
+      "Fairy",
+      "1",
+      "Status",
+      "Grass-Type Allies add 2 to their Defense pool."
+    ],
+    [
+      "Light of Ruin",
+      "Fairy",
+      "3",
+      "Special",
+      "1d3 recoil damage."
+    ],
+    [
+      "Counter",
+      "Fighting",
+      "2",
+      "Physical",
+      "If user took damage from a Fighting-Type or Normal-Type damage last round, counter does double damage, otherwise this attack misses."
+    ],
+    [
+      "Rock Smash",
+      "Fighting",
+      "1",
+      "Physical",
+      "If 3 or more damage is dealt, remove 1 die from target's defense dice pool."
+    ],
+    [
+      "Close Combat",
+      "Fighting",
+      "3",
+      "Physical",
+      "Remove 1 die from the Defense and Special Defense dice pools."
+    ],
+    [
+      "Final Gambit",
+      "Fighting",
+      "2",
+      "Special",
+      "User Pokemon faints, target loses HP equal to the amount of HP lost by the user."
+    ],
+    [
+      "Coaching",
+      "Fighting",
+      "1",
+      "Status",
+      "Only useable in multi-battles. Add 1 to the Attack and Defense dice pools of all allies."
+    ],
+    [
+      "Sacred Fire",
+      "Fire",
+      "2",
+      "Physical",
+      "With an even number of successes, target is burned."
+    ],
+    [
+      "Lava Plume",
+      "Fire",
+      "1",
+      "Special",
+      "Target and allies are burned on critical."
+    ],
+    [
+      "Fiery Dance",
+      "Fire",
+      "2",
+      "Special",
+      "If 3 or more damage is dealt, add 1 too user's Special Attack dice pool."
+    ],
+    [
+      "Burning Jealousy",
+      "Fire",
+      "2",
+      "Special",
+      "This move attacks all opponents. If any opponent buffed their stats this turn they are burned."
+    ],
+    [
+      "Sky Attack",
+      "Flying",
+      "3",
+      "Physical",
+      "User charges this move for one round, attacking the next. If 3 or more damage would be dealt, target flinches."
+    ],
+    [
+      "Brave Bird",
+      "Flying",
+      "3",
+      "Physical",
+      "1d3 recoil damage."
+    ],
+    [
+      "Dual Wingbeat",
+      "Flying",
+      "2",
+      "Physical",
+      "Roll this attack up too 2 times."
+    ],
+    [
+      "Destiny Bond",
+      "Ghost",
+      "1",
+      "Status",
+      "User and target become bonded. if user faints through a damage-dealing attack, bonded Pokemon faints as well."
+    ],
+    [
+      "Phantom Force",
+      "Ghost",
+      "2",
+      "Physical",
+      "User disappears for one round, attacking on the second. This move ignores prevention moves such as Reflect."
+    ],
+    [
+      "Stun Spore",
+      "Grass",
+      "1",
+      "Status",
+      "Target becomes paralyzed."
+    ],
+    [
+      "Grass Whistle",
+      "Grass",
+      "1",
+      "Status",
+      "Target is put to sleep."
+    ],
+    [
+      "Grass Knot",
+      "Grass",
+      "2",
+      "Special",
+      "If user is heavier than target add 3 dice to the dice pool."
+    ],
+    [
+      "Frustration",
+      "Normal",
+      "",
+      "Physical",
+      ""
+    ],
+    [
+      "Extreme Speed",
+      "Normal",
+      "2",
+      "Physical",
+      "This move always goes first."
+    ],
+    [
+      "Helping Hand",
+      "Normal",
+      "2",
+      "Status",
+      "User adds 3 dice to target ally's next attack."
+    ],
+    [
+      "Slack Off",
+      "Normal",
+      "2",
+      "Status",
+      "User gains HP equal to half its maximum."
+    ],
+    [
+      "Feint",
+      "Normal",
+      "1",
+      "Physical",
+      "User targets a Pokemon using prevention moves Like Protect and Detect, The shielding moves effects are lifted for the remainder of the round."
+    ],
+    [
+      "Captivate",
+      "Normal",
+      "1",
+      "Status",
+      "If target is the opposite gender, remove 2 dice from their Special Attack dice pool."
+    ],
+    [
+      "Shell Smash",
+      "Normal",
+      "2",
+      "Status",
+      "Add 2 dice to the Attack, Special Attack, and Speed dice pools. Remove 1 die from the Defense and Special Defense dice pools."
+    ],
+    [
+      "Boomburst",
+      "Normal",
+      "3",
+      "Special",
+      ""
+    ],
+    [
+      "Tearful Look",
+      "Normal",
+      "2",
+      "Status",
+      "Remove 1 die from target's Attack and Special Attack dice pools."
+    ],
+    [
+      "Poison Gas",
+      "Poison",
+      "1",
+      "Status",
+      "Target is poisoned."
+    ],
+    [
+      "Venoshock",
+      "Poison",
+      "3",
+      "Special",
+      "If target is poisoned, add 3 dice to this attacks dice pool."
+    ],
+    [
+      "Coil",
+      "Poison",
+      "2",
+      "Status",
+      "Add 1 die to the Attack and Defense dice pools. Gain 1 die on users next attack."
+    ],
+    [
+      "Teleport",
+      "Psychic",
+      "1",
+      "Status",
+      "User ends combat with a wild Pokemon. This move does nothing in a trainer battle."
+    ],
+    [
+      "Future Sight",
+      "Psychic",
+      "3",
+      "Special",
+      "This move does nothing on the turn it is selected, attacking on the second. Even if target is switched out, this attack still hits."
+    ],
+    [
+      "Calm Mind",
+      "Psychic",
+      "2",
+      "Status",
+      "Add 1 die to the Special Attack and Special Defense dice pools."
+    ],
+    [
+      "Heart Swap",
+      "Psychic",
+      "2",
+      "Status",
+      "Trade all current stat values with target."
+    ],
+    [
+      "Magic Room",
+      "Psychic",
+      "1",
+      "Status",
+      "For 5 rounds, held items cannot be used."
+    ],
+    [
+      "Instruct",
+      "Psychic",
+      "2",
+      "Status",
+      "Target repeats their most recent move as a separate combat action."
+    ],
+    [
+      "Rock Blast",
+      "Rock",
+      "1",
+      "Physical",
+      "Roll this attack up to 5 times."
+    ],
+    [
+      "Accelerock",
+      "Rock",
+      "2",
+      "Physical",
+      "This move goes first."
+    ],
+    [
+      "Doom Desire",
+      "Steel",
+      "3",
+      "Special",
+      "This move does nothing the turn it is selected. On the next turn roll this attack against the target, even if they aren't' on the field."
+    ],
+    [
+      "Lunge",
+      "Bug",
+      "2",
+      "Physical",
+      "On a successful hit, remove 1 die from targets Attack dice pool."
+    ],
+    [
+      "Flatter",
+      "Dark",
+      "2",
+      "Status",
+      "Target Pokemon adds 1 die to its Special Attack pool and becomes confused."
+    ],
+    [
+      "Punishment",
+      "Dark",
+      "2",
+      "Physical",
+      "Add 1 die to the dice pool for each stat increase this Pokemon has had this battle."
+    ],
+    [
+      "Night Daze",
+      "Dark",
+      "2",
+      "Special",
+      "If 2 or more damage is inflicted, remove 1 die from targets dice pool."
+    ],
+    [
+      "Jaw Lock",
+      "Dark",
+      "2",
+      "Physical",
+      "Target cannot switch out."
+    ],
+    [
+      "Draco Meteor",
+      "Dragon",
+      "3",
+      "Special",
+      "If successful, remove 2 dice from the target's Special Attack dice pool."
+    ],
+    [
+      "Clangorous Soul",
+      "Dragon",
+      "2",
+      "Status",
+      "User loses 3 HP. Add 1 die each too the Attack, Defense, Special Attack, and Speed dice pools."
+    ],
+    [
+      "Charge",
+      "Electric",
+      "2",
+      "Status",
+      "On the next successful attack with an Electric-Type move double the damage."
+    ],
+    [
+      "Wild Charge",
+      "Electric",
+      "2",
+      "Physical",
+      "1d3 recoil damage"
+    ],
+    [
+      "Zing Zap",
+      "Electric",
+      "2",
+      "Physical",
+      "If 3 or more damage would be dealt, target flinches."
+    ],
+    [
+      "Floral Healing",
+      "Fairy",
+      "1",
+      "Status",
+      "User heals half their max HP. If Grassy Terrain is active, heal an addition 1/4 of their max HP."
+    ],
+    [
+      "Misty Terrain",
+      "Fairy",
+      "2",
+      "Status",
+      "The battlefield becomes misty for 5 rounds. Ignore the first round of status effects in the mist. Dragon-Type moves targeting or originating from user suffer -2 penalty to the dice pool."
+    ],
+    [
+      "Seismic Toss",
+      "Fighting",
+      "2",
+      "Physical",
+      "If successful, user inflicts 1d6 x tier damage to the target."
+    ],
+    [
+      "Focus Punch",
+      "Fighting",
+      "3",
+      "Physical",
+      "Charge for 1 round and then go last next round. If user takes no damage in that time add 3 dice to the dice pool."
+    ],
+    [
+      "Focus Palm",
+      "Fighting",
+      "1",
+      "Physical",
+      "If 3 or more damage is dealt, target is paralyzed."
+    ],
+    [
+      "Sacred Sword",
+      "Fighting",
+      "2",
+      "Physical",
+      "If no damage would be inflicted, inflict 1 damage instead."
+    ],
+    [
+      "Thunderous Kick",
+      "Fighting",
+      "2",
+      "Physical",
+      "Remove 1 from target's Defense stat."
+    ],
+    [
+      "Sunny Day",
+      "Fire",
+      "2",
+      "Status",
+      "The sun shines bright for 5 rounds. Fire-type moves gain 2 additional dice while this move is active. Water-type attacks suffer a -2 dice penalty."
+    ],
+    [
+      "Magma Storm",
+      "Fire",
+      "2",
+      "Special",
+      "Target Pokemon makes a Defense roll at the end of the turn to escape this move. If the cannot escape they suffer 1d6 damage."
+    ],
+    [
+      "V-create",
+      "Fire",
+      "3",
+      "Physical",
+      "If successful target removes 1 die from their Defense, Special Defense, and Speed dice pools."
+    ],
+    [
+      "Aeroblast",
+      "Flying",
+      "2",
+      "Special",
+      "With an even number of successes, this attack is a critical hit."
+    ],
+    [
+      "Growth",
+      "Normal",
+      "1",
+      "Status",
+      "Add 1 die to users Attack and Special Attack dice pools. If Sunny Day is active, add 2 dice."
+    ],
+    [
+      "Defense Curl",
+      "Normal",
+      "1",
+      "Status",
+      "Add 1 die to user's Defense dice pool. If user used Ice Ball or Rollout, add 4 to the dice pool."
+    ],
+    [
+      "Soft-Boiled",
+      "Normal",
+      "2",
+      "Status",
+      "Target regains HP equal to half of its maximum. User can target themselves."
+    ],
+    [
+      "Hyper Fang",
+      "Normal",
+      "2",
+      "Physical",
+      "If 3 or more damage would be dealt, target flinches."
+    ],
+    [
+      "Snore",
+      "Normal",
+      "1",
+      "Special",
+      "Only usable by a sleeping Pokemon. If 3 or more damage is dealt, target flinches."
+    ],
+    [
+      "False Swipe",
+      "Normal",
+      "1",
+      "Physical",
+      "This attack will not bring target below 1HP under any circumstance."
+    ],
+    [
+      "Safeguard",
+      "Normal",
+      "3",
+      "Status",
+      "Prevent all status conditions and confusion for 5 rounds."
+    ],
+    [
+      "Fake Out",
+      "Normal",
+      "1",
+      "Physical",
+      "If this move is used first after entering or reentering the battlefield, target flinches if successful."
+    ],
+    [
+      "Wish",
+      "Normal",
+      "1",
+      "Status",
+      "Wish does nothing the turn it is selected. At the end of the next turn user heals half their max HP."
+    ],
+    [
+      "Hyper Voice",
+      "Normal",
+      "2",
+      "Special",
+      "This move hits all enemy combatants and ignores the move Substitute."
+    ],
+    [
+      "Judgment",
+      "Normal",
+      "2",
+      "Special",
+      "Trainer can choose to have the typing of this move be any type."
+    ],
+    [
+      "Reflect Type",
+      "Normal",
+      "2",
+      "Status",
+      "User changes 1 of opponents type to the type of their choosing for the rest of the battle."
+    ],
+    [
+      "Play Nice",
+      "Normal",
+      "1",
+      "Status",
+      "Target removes 1 die from its Attack dice pool."
+    ],
+    [
+      "Multi-Attack",
+      "Normal",
+      "3",
+      "Physical",
+      "This moves typing is dependant on the memory held by the user. If no memory is held it is Normal-type."
+    ],
+    [
+      "Acupressure",
+      "Normal",
+      "2",
+      "Status",
+      "Roll a d6 and add 2 dice to the corresponding dice pool:\n1-Attack\n2-Defense\n3-Special Attack\n4-Special Defense\n5-Speed\n6-Trainers choice"
+    ],
+    [
+      "Acid Armor",
+      "Poison",
+      "1",
+      "Status",
+      "Add 2 dice to users Defense dice pool"
+    ],
+    [
+      "Sludge Wave",
+      "Poison",
+      "3",
+      "Special",
+      "Target is poisoned on a critical hit."
+    ],
+    [
+      "Corrosive Gas",
+      "Poison",
+      "1",
+      "Status",
+      "Target's held item is unusable for the remainder of combat and cannot be changed for a different item."
+    ],
+    [
+      "Barrier",
+      "Psychic",
+      "1",
+      "Status",
+      "Add 2 dice to user's Defense dice pool."
+    ],
+    [
+      "Trick",
+      "Psychic",
+      "1",
+      "Status",
+      "User switches held item with target. Move fails if both are not holding items."
+    ],
+    [
+      "Psycho Boost",
+      "Psychic",
+      "3",
+      "Special",
+      "If successful, remove 2 dice from target's Special Attack dice pool."
+    ],
+    [
+      "G-Max Rapid Flow",
+      "Water",
+      "Urshifu",
+      "Physical",
+      "Protection move such as Detect or Protect have no effect against this move."
+    ],
+    [
+      "G-Max Steelsurge",
+      "Steel",
+      "Copperajah",
+      "Physical",
+      "Any opposing Pokemon entering the battlefield take 1d3 damage."
+    ],
+    [
+      "Never-Ending Nightmare",
+      "Ghostium Z",
+      "Z-1",
+      "Either",
+      ""
+    ],
+    [
+      "Twinkle Tackle",
+      "Fairy",
+      "Z-1",
+      "Either",
+      ""
+    ],
+    [
+      "Splintered Stormshards",
+      "Lycanium Z",
+      "Z-2",
+      "Physical",
+      "Remove any active battlefield effects."
+    ],
+    [
+      "Silver Wind",
+      "Bug",
+      "1",
+      "Special",
+      "Add 1 die to each stat pool on a critical."
+    ],
+    [
+      "Quiver Dance",
+      "Bug",
+      "2",
+      "Status",
+      "Add 1 die to the Special Attack, Special Defense, and Speed dice pools."
+    ],
+    [
+      "Memento",
+      "Dark",
+      "3",
+      "Status",
+      "Lower all of targets stats by 2. The user faints."
+    ],
+    [
+      "Sucker Punch",
+      "Dark",
+      "2",
+      "Physical",
+      "If target is second to attack, add 2 to the dice pool, otherwise this move fails."
+    ],
+    [
+      "Snarl",
+      "Dark",
+      "1",
+      "Special",
+      "All enemy combatants suffer -1 to their Special Defense dice pools."
+    ],
+    [
+      "Obstruct",
+      "Dark",
+      "",
+      "Status",
+      ""
+    ],
+    [
+      "Roar of Time",
+      "Dragon",
+      "3",
+      "Special",
+      "Add 4 dice to your dice pool, user cannot attack next turn."
+    ],
+    [
+      "Breaking Swipe",
+      "Dragon",
+      "1",
+      "Physical",
+      "This move attacks all opponents. Any target that takes damage removes 1 from their Attack dice pools."
+    ],
+    [
+      "Volt Tackle",
+      "Electric",
+      "3",
+      "Physical",
+      "Target is paralyzed on critical. 1d3 recoil damage."
+    ],
+    [
+      "Bolt Strike",
+      "Electric",
+      "3",
+      "Physical",
+      "If 3 or more damage is inflicted, target is paralyzed."
+    ],
+    [
+      "Plasma Fists",
+      "Electric",
+      "3",
+      "Physical",
+      "On a successful hit and for the remainder of the turn, any moves that go after Plasma fists are changed to Electric-type."
+    ],
+    [
+      "Play Rough",
+      "Fairy",
+      "2",
+      "Physical",
+      "If 3 or more damage is inflicted, target removes 1 die from its Attack dice pool."
+    ],
+    [
+      "Fleur Cannon",
+      "Fairy",
+      "3",
+      "Status",
+      "User removes 2 dice from their Special Attack dice pools."
+    ],
+    [
+      "High Jump Kick",
+      "Fighting",
+      "3",
+      "Physical",
+      "If unsuccessful user takes 1d6 damage."
+    ],
+    [
+      "Superpower",
+      "Fighting",
+      "2",
+      "Physical",
+      "Remove 1 die from target's Attack and Defense dice pools."
+    ],
+    [
+      "Aura Sphere",
+      "Fighting",
+      "2",
+      "Special",
+      "If no damage would be inflicted, inflict 1 damage instead."
+    ],
+    [
+      "Ice Burn",
+      "Ice",
+      "3",
+      "Special",
+      "If 3 or more damage is dealt, target is burned."
+    ],
+    [
+      "Razor Wind",
+      "Normal",
+      "2",
+      "Special",
+      "User is unable to switch out while this move is active. Nothing happens on the turn this move is selected, attacking on each subsequent turn until interrupted."
+    ],
+    [
+      "Horn Attack",
+      "Normal",
+      "2",
+      "Physical",
+      ""
+    ],
+    [
+      "Leer",
+      "Normal",
+      "1",
+      "Status",
+      "Target removes 1 die from their Defense dice pool."
+    ],
+    [
+      "Quick Attack",
+      "Normal",
+      "1",
+      "Physical",
+      "This attack will always go first."
+    ],
+    [
+      "Focus Energy",
+      "Normal",
+      "1",
+      "Status",
+      "1 less 6 needed for a Critical Hit."
+    ],
+    [
+      "Glare",
+      "Normal",
+      "1",
+      "Status",
+      "Target is paralyzed."
+    ],
+    [
+      "Sharpen",
+      "Normal",
+      "1",
+      "Status",
+      "Add 1 to users Attack dice pool."
+    ],
+    [
+      "Swagger",
+      "Normal",
+      "1",
+      "Status",
+      "Target adds 2 dice to their Attack dice pool and becomes confused."
+    ],
+    [
+      "Pain Split",
+      "Normal",
+      "2",
+      "Status",
+      "Add the current HP of user and target then divide this number by 2. Increase or decrease user and targets HP to match this value."
+    ],
+    [
+      "Uproar",
+      "Normal",
+      "1",
+      "Special",
+      "This move continues for 3 rounds. Pokemon nearby will be unable to sleep or are woken up immediately."
+    ],
+    [
+      "Assist",
+      "Normal",
+      "2",
+      "Status",
+      "Choose any move from any Pokemon on an opponent's roster and use that move."
+    ],
+    [
+      "Crush Claw",
+      "Normal",
+      "1",
+      "Physical",
+      "If successful with an even number of successes, remove 1 die from target's Defense dice pool."
+    ],
+    [
+      "Trump Card",
+      "Normal",
+      "2",
+      "Special",
+      "Each time Trump Card is used, add 1 to the dice pool for this attack."
+    ],
+    [
+      "Double Hit",
+      "Normal",
+      "1",
+      "Physical",
+      "Roll this Attack a maximum of 2 times."
+    ],
+    [
+      "Retaliate",
+      "Normal",
+      "2",
+      "Physical",
+      "If target caused an ally to faint, add 5 dice to this attack."
+    ],
+    [
+      "Confide",
+      "Normal",
+      "1",
+      "Status",
+      "Remove 1 die from target's Special Attack dice pool."
+    ],
+    [
+      "VeeVee Volley",
+      "Normal",
+      "1",
+      "Physical",
+      "This move always hits."
+    ],
+    [
+      "Flail",
+      "Normal",
+      "1",
+      "Physical",
+      "Roll a d6 to determine how many dice to add to this attacks dice pool:\n1-Add no dice\n2-Add 1 die\n3-Add 2 dice\n4-Add 3 dice\n5-Add 4 dice\n6-Add 5 dice"
+    ],
+    [
+      "Sludge Bomb",
+      "Poison",
+      "2",
+      "Special",
+      "If 2 or more damage would be dealt, the target is poisoned."
+    ],
+    [
+      "Shell Side Arm",
+      "Poison",
+      "2",
+      "Special",
+      "This move is Special or Physical based on whichever has a higher damage potential. If 3 or more damage is dealt, target is poisoned."
+    ],
+    [
+      "G-Max Wind Rage",
+      "Flying",
+      "Corviknight",
+      "Physical",
+      "Protective effects from moves like Reflect or Light Screen are removed."
+    ],
+    [
+      "G-Max Meltdown",
+      "Steel",
+      "Melmetal",
+      "Physical",
+      "Target cannot use the same move twice in a row for 3 rounds."
+    ],
+    [
+      "Corkscrew Crash",
+      "Steelium Z",
+      "Z-1",
+      "Either",
+      ""
+    ],
+    [
+      "Let's Snuggle Forever",
+      "Mimikium Z",
+      "Z-2",
+      "Physical",
+      ""
+    ],
+    [
+      "Signal Beam",
+      "Bug",
+      "1",
+      "Special",
+      "If 3 or more damage is inflicted the target is confused."
+    ],
+    [
+      "Struggle Bug",
+      "Bug",
+      "1",
+      "Special",
+      "Target suffers -1 to their Special Attack."
+    ],
+    [
+      "Taunt",
+      "Dark",
+      "1",
+      "Status",
+      "Target will now only attack this Pokemon."
+    ],
+    [
+      "Dark Pulse",
+      "Dark",
+      "1",
+      "Special",
+      "Target flinches on critical."
+    ],
+    [
+      "Parting Shot",
+      "Dark",
+      "2",
+      "Status",
+      "User attacks and then is switched out. This move ignores entry hazards."
+    ],
+    [
+      "Spacial Rend",
+      "Dragon",
+      "3",
+      "Special",
+      "If there is an even number of successes and the attack is successful it is a critical hit."
+    ],
+    [
+      "Eternabeam",
+      "Dragon",
+      "3",
+      "Special",
+      "User needs to recharge for 1 turn if this move misses."
+    ],
+    [
+      "Shock Wave",
+      "Electric",
+      "1",
+      "Special",
+      "If no damage were to be dealt, deal 1 damage instead."
+    ],
+    [
+      "Fusion Bolt",
+      "Electric",
+      "3",
+      "Physical",
+      "If Fusion Flare is used this round or last round, add 3 to your dice pool."
+    ],
+    [
+      "Zippy Zap",
+      "Electric",
+      "1",
+      "Physical",
+      "This move is always a Critical Hit."
+    ],
+    [
+      "Fairy Wind",
+      "Fairy",
+      "1",
+      "Special",
+      ""
+    ],
+    [
+      "Nature's Madness",
+      "Fairy",
+      "3",
+      "Special",
+      "This move deals damage equal to half of the target's remaining HP."
+    ],
+    [
+      "Triple Kick",
+      "Fighting",
+      "2",
+      "Physical",
+      "This attack has a maximum of 3 hits. On each successful hit add 1 die to the dice pool."
+    ],
+    [
+      "Revenge",
+      "Fighting",
+      "2",
+      "Physical",
+      "This move goes last. If user took damage this turn, add 3 dice to this attacks dice pool."
+    ],
+    [
+      "Drain Punch",
+      "Fighting",
+      "2",
+      "Physical",
+      "User gains HP equal to half the amount of damage inflicted."
+    ],
+    [
+      "Flying Press",
+      "Fighting",
+      "2",
+      "Physical",
+      "Flying Press may deal Flying-Type damage if user desires."
+    ],
+    [
+      "Will-O-Wisp",
+      "Fire",
+      "1",
+      "Status",
+      "If successful target is burned."
+    ],
+    [
+      "Fury Attack",
+      "Normal",
+      "1",
+      "Physical",
+      "Roll this attack a maximum of 5 times."
+    ],
+    [
+      "Growl",
+      "Normal",
+      "1",
+      "Status",
+      "Target removes 1 die from their Attack dice pool."
+    ],
+    [
+      "Rage",
+      "Normal",
+      "1",
+      "Physical",
+      "Until the end of next turn add 1 die to the Attack dice pool for each time the user is damaged."
+    ],
+    [
+      "Bide",
+      "Normal",
+      "1",
+      "Physical",
+      "Wait d3 turns. At the end of that time bide deals double the damage taken in that time by user."
+    ],
+    [
+      "Barrage",
+      "Normal",
+      "1",
+      "Physical",
+      "Roll this attack up to 5 times."
+    ],
+    [
+      "Conversion",
+      "Normal",
+      "1",
+      "Status",
+      "User chooses a move they currently know and changes their typing to match the typing of the move."
+    ],
+    [
+      "Conversion 2",
+      "Normal",
+      "1",
+      "Status",
+      "User changes their typing to match the type of the move that last did damage to them."
+    ],
+    [
+      "Milk Drink",
+      "Normal",
+      "2",
+      "Status",
+      "Target regains HP equal to half their max HP."
+    ],
+    [
+      "Baton Pass",
+      "Normal",
+      "1",
+      "Status",
+      "User switches with another Pokemon on the roster. all bonuses are transferred to the Pokemon switching in."
+    ],
+    [
+      "Stockpile",
+      "Normal",
+      "1",
+      "Status",
+      "Add 1 to the users stockpile."
+    ],
+    [
+      "Recycle",
+      "Normal",
+      "1",
+      "Status",
+      "User may have the effects of a previously used item as if it were not discarded."
+    ],
+    [
+      "Wring Out",
+      "Normal",
+      "3",
+      "Special",
+      "User adds 1 die to this attacks dice pool for the difference in HP if target has a higher HP."
+    ],
+    [
+      "Crush Grip",
+      "Normal",
+      "3",
+      "Physical",
+      "Add 1 die to this attack's dice pool for each multiple of 5 opponent has left in HP."
+    ],
+    [
+      "Bestow",
+      "Normal",
+      "1",
+      "Status",
+      "User gives its held item to target."
+    ],
+    [
+      "Happy Hour",
+      "Normal",
+      "1",
+      "Status",
+      "Double the amount of money earned at the end of the current battle."
+    ],
+    [
+      "Stuff Cheeks",
+      "Normal",
+      "1",
+      "Status",
+      "If user eats a held berry they add 2 to their Defense dice pool in addition to gaining the benefits of the berry."
+    ],
+    [
+      "Weather Ball",
+      "Normal",
+      "1",
+      "Special",
+      "The elemental type of this move is determined by the active weather:\nSunny: Fire\nRainy: Water\nHailing: Ice\nSandstorm: Rock\nIf there is an active weather condition add 3 to this attacks dice\npool."
+    ],
+    [
+      "Poison Fang",
+      "Poison",
+      "4",
+      "Physical",
+      "If 3 or more damage would be dealt, target is poisoned."
+    ],
+    [
+      "Acid Spray",
+      "Poison",
+      "2",
+      "Special",
+      "If successful remove 2 dice from target's Special Defense dice pool."
+    ],
+    [
+      "Reflect",
+      "Psychic",
+      "2",
+      "Status",
+      "Halve the damage taken on next Physical attack."
+    ],
+    [
+      "Magic Coat",
+      "Psychic",
+      "2",
+      "Status",
+      "If target uses a status effect move, the effect instead hits target. This move fails if user goes second."
+    ],
+    [
+      "Miracle Eye",
+      "Psychic",
+      "2",
+      "Status",
+      "User can hit Dark-type Pokemon with Psychic-type moves."
+    ],
+    [
+      "Trick Room",
+      "Psychic",
+      "1",
+      "Status",
+      "For 5 rounds, turn order goes from slowest to fastest."
+    ],
+    [
+      "Ally Switch",
+      "Psychic",
+      "1",
+      "Status",
+      "User switches spots in the turn order with target Ally."
+    ],
+    [
+      "Photon Geyser",
+      "Psychic",
+      "3",
+      "Special",
+      "This move is Special or Physical based on whichever has the higher damage potential. If this move is Special, ignore any barriers opponent has."
+    ],
+    [
+      "Rock Wrecker",
+      "Rock",
+      "3",
+      "Physical",
+      ""
+    ],
+    [
+      "Bullet Punch",
+      "Steel",
+      "1",
+      "Physical",
+      ""
+    ]
+  ]
+}
